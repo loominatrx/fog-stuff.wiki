@@ -73,6 +73,9 @@ This page will guide you to install custom ROM properly. I will try to make this
 
 ## Additional touches
 
+> [!IMPORTANT]
+> If you are flashing Android 14 ROM, **do not** install TWRP at this moment, as the latest version of TWRP (v3.7.0 as of writing this) can't handle Android 14's encryption.
+
 > [!NOTE]
 > If you don't want to install TWRP or any flashable ZIP files (like Magisk, GApps, or custom kernel), feel free to skip these steps and reboot to system immediately.
 
