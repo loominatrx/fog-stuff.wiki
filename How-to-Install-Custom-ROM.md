@@ -84,7 +84,7 @@ This page will guide you to install custom ROM properly. I will try to make this
 1. Go back to main screen
 2. Go to `Advanced -> Flash Current TWRP`
 3. Swipe to flash TWRP. It shouldn't take a while.
-4. (Optional) Reboot to system if you don't want to install flashable ZIP files.
+4. Reboot to recovery if you want to install flashable ZIP files, otherwise reboot to system.
 
 > [!IMPORTANT]
 > If you see the same error like after you flashed the ROM, you can safely ignore those, as those partition are not mounted properly after a ROM install.
